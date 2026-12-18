@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đặt lịch đo - Tiệm may áo dài Lụa Mây</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500&family=Literata:wght@700&display=swap">
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <header>
+      <p class="site-name">Lụa Mây</p>
+      <nav>
+        <ul>
+          <li><a href="index.html">Bảng giá may</a></li>
+          <li><a href="dat-lich.html">Đặt lịch đo</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <h1>Đặt lịch đo áo dài</h1>
+      <form action="/dat-lich-do" method="post">
+        <p>
+          <label for="ho-ten">Họ tên</label>
+          <input type="text" id="ho-ten" name="ho_ten" required>
+        </p>
+        <p>
+          <label for="so-dien-thoai">Số điện thoại</label>
+          <input type="tel" id="so-dien-thoai" name="so_dien_thoai" pattern="0[0-9]{9}" required>
+        </p>
+        <p>
+          <label for="ngay-do">Ngày đến đo</label>
+          <input type="date" id="ngay-do" name="ngay_do" required>
+        </p>
+        <p>
+          <button type="submit">Gửi lịch hẹn</button>
+        </p>
+      </form>
+    </main>
+    <footer>
+      <p>Tiệm mở cửa từ 8 giờ đến 20 giờ, nghỉ thứ Hai.</p>
+    </footer>
+  </body>
+</html>
